@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Fès Maps</title>
   <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
-  <link rel="stylesheet" href="styles.css?v=4dab73e" />
+  <link rel="stylesheet" href="styles.css?v=c7bee02" />
   <meta http-equiv="Cache-Control" content="no-cache" />
-  <script>window.__FES_VERSION="4dab73e · 2026-11-13 19:23";</script>
+  <script>window.__FES_VERSION="c7bee02 · 2026-12-09 23:15";</script>
 </head>
 <body>
   <div class="app">
@@ -75,6 +75,11 @@
           </span></h3>
           <div class="vhead"><span></span><span>Pin</span><span>Name</span></div>
           <div id="typeList" class="typelist"></div>
+
+          <h3 class="row-h">My places <span class="mini" id="manualCount"></span><span class="mini" style="margin-left:auto">
+            <button class="link" id="btnAddPlace">+ add</button> · <button class="link" id="btnExportPlaces">save to file</button> · <label class="link" style="cursor:pointer">load file<input id="importPlaces" type="file" accept=".json,.geojson" hidden /></label>
+          </span></h3>
+          <div id="manualList" class="manuallist"><p class="hint">Places you add with <b>＋ Add place</b> appear here. They look like every other place on the map.</p></div>
 
           <div id="hiddenBox" class="hiddenbox hidden">
             <h3>Hidden or renamed <span id="hiddenCount" class="mini"></span></h3>
@@ -159,6 +164,7 @@
         <ul id="suggest" class="suggest hidden"></ul>
       </div>
       <div class="quickbar">
+        <button id="qAdd" class="btn ghost" title="Click on the map to add a place that is missing (hotel, site, project…)">＋ Add place</button>
         <button id="qDraw" class="btn ghost" title="Draw a rectangle on the map to frame exactly that area (shortcut: Shift + drag)">▭ Select area</button>
         <button id="qCopy" class="btn primary browser-only">Copy</button>
         <button id="qInsert" class="btn primary office-only hidden">Insert into slide</button>
@@ -170,6 +176,7 @@
           <div id="hover" class="hoverring hidden"></div>
           <div id="drawRect" class="drawrect hidden"></div>
           <div id="drawHint" class="drawhint hidden">Drag a rectangle over the area you want · Esc to cancel</div>
+          <div id="addHint" class="drawhint hidden">Click on the map where the place is · Esc to cancel</div>
           <div id="loading" class="loading hidden"><div class="spinner"></div><span id="loadingMsg">Loading…</span></div>
           <div id="empty" class="emptymsg hidden"></div>
         </div>
@@ -203,7 +210,7 @@
       setTimeout(function () { if (!window.__fesReady && !legacy) show('The map script did not load. Reload the page (Ctrl+F5).'); }, 15000);
     })();
   </script>
-  <script src="fes-data.js?v=4dab73e"></script>
-  <script src="app.js?v=4dab73e"></script>
+  <script src="fes-data.js?v=c7bee02"></script>
+  <script src="app.js?v=c7bee02"></script>
 </body>
 </html>
