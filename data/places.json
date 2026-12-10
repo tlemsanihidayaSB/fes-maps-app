@@ -148,6 +148,12 @@
    "kind": "delete",
    "name": "Murailles partant du grand Mechouar à Bab Dekaken",
    "updated": "2026-12-10T12:20:54.962Z"
+  },
+  {
+   "id": "n13275735051",
+   "kind": "delete",
+   "name": "Bab Mahrouk",
+   "updated": "2026-12-10T12:21:01.823Z"
   }
  ]
 }
