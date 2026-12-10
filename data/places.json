@@ -41,6 +41,12 @@
    "kind": "delete",
    "name": "Tannery",
    "updated": "2026-12-10T11:48:30.796Z"
+  },
+  {
+   "id": "n6038504766",
+   "kind": "delete",
+   "name": "Tannery Terrasse shop",
+   "updated": "2026-12-10T11:48:43.587Z"
   }
  ]
 }
