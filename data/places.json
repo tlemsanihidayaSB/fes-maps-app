@@ -164,6 +164,16 @@
    "name": "Bab El Matmar",
    "nameEn": "",
    "updated": "2026-12-10T12:26:36.956Z"
+  },
+  {
+   "id": "mmxhj992v4gwj",
+   "kind": "add",
+   "lon": -4.97278,
+   "lat": 34.0623508,
+   "type": "gate",
+   "name": "Bab El-Hamra",
+   "nameEn": "",
+   "updated": "2026-12-10T12:28:17.148Z"
   }
  ]
 }
