@@ -53,6 +53,12 @@
    "kind": "delete",
    "name": "Fes Tannery",
    "updated": "2026-12-10T11:48:46.531Z"
+  },
+  {
+   "id": "sz:all",
+   "kind": "size",
+   "value": 1.35,
+   "updated": "2026-12-10T12:00:26.085Z"
   }
  ]
 }
