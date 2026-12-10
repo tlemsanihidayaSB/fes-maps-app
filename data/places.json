@@ -59,13 +59,6 @@
    "kind": "size",
    "value": 0.9,
    "updated": "2026-12-10T12:00:28.655Z"
-  },
-  {
-   "id": "nm:test",
-   "kind": "name",
-   "name": "Test nom",
-   "nameEn": "Test name",
-   "updated": "2026-12-10T12:03:45.378Z"
   }
  ]
 }
