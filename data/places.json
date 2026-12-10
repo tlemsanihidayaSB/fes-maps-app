@@ -1,14 +1,3 @@
 {
- "records": [
-  {
-   "id": "test-relay-check",
-   "kind": "add",
-   "lon": -4.978,
-   "lat": 34.064,
-   "type": "hotel",
-   "name": "Test (relay check)",
-   "nameEn": "",
-   "updated": "2026-12-10T00:18:03.408Z"
-  }
- ]
+ "records": []
 }
