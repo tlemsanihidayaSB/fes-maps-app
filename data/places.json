@@ -97,6 +97,16 @@
    "name": "Foundouk Berka",
    "nameEn": "",
    "updated": "2026-12-10T12:10:55.065Z"
+  },
+  {
+   "id": "mmxhis3hzda2r",
+   "kind": "add",
+   "lon": -4.9731954,
+   "lat": 34.0653436,
+   "type": "craft_shop",
+   "name": "Place Seffarine",
+   "nameEn": "",
+   "updated": "2026-12-10T12:14:56.739Z"
   }
  ]
 }
