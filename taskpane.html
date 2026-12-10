@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Fès Maps</title>
   <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
-  <link rel="stylesheet" href="styles.css?v=c7bee02" />
+  <link rel="stylesheet" href="styles.css?v=bb477fc" />
   <meta http-equiv="Cache-Control" content="no-cache" />
-  <script>window.__FES_VERSION="c7bee02 · 2026-12-09 23:15";</script>
+  <script>window.__FES_VERSION="bb477fc · 2026-12-10 00:09";window.__FES_SHARED_URL="https://fes-maps-relay.telemsanihidaya.workers.dev";</script>
 </head>
 <body>
   <div class="app">
@@ -76,10 +76,16 @@
           <div class="vhead"><span></span><span>Pin</span><span>Name</span></div>
           <div id="typeList" class="typelist"></div>
 
-          <h3 class="row-h">My places <span class="mini" id="manualCount"></span><span class="mini" style="margin-left:auto">
+          <h3 class="row-h">Added places <span class="mini" id="manualCount"></span><span class="mini" style="margin-left:auto">
             <button class="link" id="btnAddPlace">+ add</button> · <button class="link" id="btnExportPlaces">save to file</button> · <label class="link" style="cursor:pointer">load file<input id="importPlaces" type="file" accept=".json,.geojson" hidden /></label>
           </span></h3>
           <div id="manualList" class="manuallist"><p class="hint">Places you add with <b>＋ Add place</b> appear here. They look like every other place on the map.</p></div>
+          <p class="hint">Saved: <span id="sharedStatus" class="mini">only on this computer</span></p>
+
+          <div id="deletedBox" class="hiddenbox hidden">
+            <h3>Deleted places <span id="deletedCount" class="mini"></span></h3>
+            <div id="deletedList"></div>
+          </div>
 
           <div id="hiddenBox" class="hiddenbox hidden">
             <h3>Hidden or renamed <span id="hiddenCount" class="mini"></span></h3>
@@ -110,6 +116,9 @@
               <span>+ Add your own layer (GeoJSON, KML, zipped shapefile)</span>
             </label>
             <ul id="customList" class="customlist"></ul>
+            <label class="field">Shared places relay (saves edits to GitHub for everyone)
+              <span class="row" style="margin:0"><input id="sharedUrl" type="text" placeholder="https://fes-maps-relay.….workers.dev" class="grow" /><button id="btnSharedConnect" class="btn small">Connect</button></span>
+            </label>
             <label class="field">Overture release <input id="overtureRelease" type="text" /></label>
           </details>
         </section>
@@ -210,7 +219,7 @@
       setTimeout(function () { if (!window.__fesReady && !legacy) show('The map script did not load. Reload the page (Ctrl+F5).'); }, 15000);
     })();
   </script>
-  <script src="fes-data.js?v=c7bee02"></script>
-  <script src="app.js?v=c7bee02"></script>
+  <script src="fes-data.js?v=bb477fc"></script>
+  <script src="app.js?v=bb477fc"></script>
 </body>
 </html>

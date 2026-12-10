@@ -187,3 +187,7 @@ details.more summary { cursor: pointer; color: var(--muted); font-size: 12px; fo
 .manuallist .mrow .sw { width: 9px; height: 9px; border-radius: 50%; flex: none; }
 .manuallist .mrow .t { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .manuallist .mrow .what { color: var(--muted); font-size: 11px; white-space: nowrap; }
+
+.mini.okc { color: #1a7f37; } .mini.badc { color: #b42318; }
+.btn.ghost.danger { color: #b42318; }
+.btn.ghost.danger:hover { border-color: #b42318; }
