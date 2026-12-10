@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Fès Maps</title>
   <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
-  <link rel="stylesheet" href="styles.css?v=8b3215c" />
+  <link rel="stylesheet" href="styles.css?v=530b45b" />
   <meta http-equiv="Cache-Control" content="no-cache" />
-  <script>window.__FES_VERSION="8b3215c · 2026-12-10 11:48";window.__FES_SHARED_URL="https://fes-maps-relay.telemsanihidaya.workers.dev";</script>
+  <script>window.__FES_VERSION="530b45b · 2026-12-10 12:02";window.__FES_SHARED_URL="https://fes-maps-relay.telemsanihidaya.workers.dev";</script>
 </head>
 <body>
   <div class="app">
@@ -82,6 +82,10 @@
           <div id="manualList" class="manuallist"><p class="hint">Places you add with <b>＋ Add place</b> appear here. They look like every other place on the map.</p></div>
           <p class="hint">Saved: <span id="sharedStatus" class="mini">only on this computer</span></p>
 
+          <div id="renamedBox" class="hiddenbox hidden">
+            <h3>Renamed places <span id="renamedCount" class="mini"></span></h3>
+            <div id="renamedList"></div>
+          </div>
           <div id="deletedBox" class="hiddenbox hidden">
             <h3>Deleted places <span id="deletedCount" class="mini"></span></h3>
             <div id="deletedList"></div>
@@ -226,7 +230,7 @@
       setTimeout(function () { if (!window.__fesReady && !legacy) show('The map script did not load. Reload the page (Ctrl+F5).'); }, 15000);
     })();
   </script>
-  <script src="fes-data.js?v=8b3215c"></script>
-  <script src="app.js?v=8b3215c"></script>
+  <script src="fes-data.js?v=530b45b"></script>
+  <script src="app.js?v=530b45b"></script>
 </body>
 </html>

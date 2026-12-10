@@ -200,3 +200,7 @@ details.more summary { cursor: pointer; color: var(--muted); font-size: 12px; fo
 .szbox #szList { margin: 4px 0; }
 .szbox .hrow { display: flex; align-items: center; gap: 6px; padding: 4px 0; border-top: 1px solid #f0eeea; font-size: 12px; }
 .szbox .hrow .t { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pop .renamebox { border-top: 1px solid #eee; margin-top: 8px; padding-top: 6px; }
+.pop .renamebox > input { width: 100%; box-sizing: border-box; margin: 4px 0; }
+.pop .renamebox .link { margin-top: 2px; }
+.pop .renamebox > input { padding: 6px 8px; border: 1px solid #ddd; border-radius: 6px; font: inherit; }
