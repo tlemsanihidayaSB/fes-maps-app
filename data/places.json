@@ -154,6 +154,16 @@
    "kind": "delete",
    "name": "Bab Mahrouk",
    "updated": "2026-12-10T12:21:01.823Z"
+  },
+  {
+   "id": "mmxhj73qlqd2t",
+   "kind": "add",
+   "lon": -4.9841261,
+   "lat": 34.06184,
+   "type": "gate",
+   "name": "Bab El Matmar",
+   "nameEn": "",
+   "updated": "2026-12-10T12:26:36.956Z"
   }
  ]
 }
