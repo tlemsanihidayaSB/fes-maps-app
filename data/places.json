@@ -35,6 +35,12 @@
    "kind": "delete",
    "name": "Tannerie Ain Azliten",
    "updated": "2026-12-10T11:48:26.731Z"
+  },
+  {
+   "id": "w575511687",
+   "kind": "delete",
+   "name": "Tannery",
+   "updated": "2026-12-10T11:48:30.796Z"
   }
  ]
 }
