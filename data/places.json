@@ -117,6 +117,12 @@
    "name": "Place Seffarine",
    "nameEn": "",
    "updated": "2026-12-10T12:15:31.730Z"
+  },
+  {
+   "id": "n262468067",
+   "kind": "delete",
+   "name": "Bab Jdid",
+   "updated": "2026-12-10T12:20:12.639Z"
   }
  ]
 }
