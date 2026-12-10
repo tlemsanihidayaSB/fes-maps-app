@@ -29,6 +29,12 @@
    "kind": "delete",
    "name": "Tannerie",
    "updated": "2026-12-10T11:48:23.328Z"
+  },
+  {
+   "id": "n2312523588",
+   "kind": "delete",
+   "name": "Tannerie Ain Azliten",
+   "updated": "2026-12-10T11:48:26.731Z"
   }
  ]
 }
