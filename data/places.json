@@ -107,6 +107,16 @@
    "name": "Place Seffarine",
    "nameEn": "",
    "updated": "2026-12-10T12:14:56.739Z"
+  },
+  {
+   "id": "mmxhisug6n2gk",
+   "kind": "add",
+   "lon": -4.9733169,
+   "lat": 34.0652983,
+   "type": "craft_shop",
+   "name": "Place Seffarine",
+   "nameEn": "",
+   "updated": "2026-12-10T12:15:31.730Z"
   }
  ]
 }
