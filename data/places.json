@@ -23,6 +23,12 @@
    "kind": "delete",
    "name": "sheep skin tannery",
    "updated": "2026-12-10T11:48:17.085Z"
+  },
+  {
+   "id": "n11305590265",
+   "kind": "delete",
+   "name": "Tannerie",
+   "updated": "2026-12-10T11:48:23.328Z"
   }
  ]
 }
