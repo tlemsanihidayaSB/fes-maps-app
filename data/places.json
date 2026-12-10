@@ -87,6 +87,16 @@
    "name": "Tannerie Chouara",
    "nameEn": "",
    "updated": "2026-12-10T12:07:57.200Z"
+  },
+  {
+   "id": "mmxhimx1ehaz4",
+   "kind": "add",
+   "lon": -4.9754436,
+   "lat": 34.0646611,
+   "type": "fondouk",
+   "name": "Foundouk Berka",
+   "nameEn": "",
+   "updated": "2026-12-10T12:10:55.065Z"
   }
  ]
 }
