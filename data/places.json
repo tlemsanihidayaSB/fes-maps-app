@@ -135,6 +135,13 @@
    "kind": "delete",
    "name": "Bab Chems",
    "updated": "2026-12-10T12:20:32.265Z"
+  },
+  {
+   "id": "nm:wdQ20406879",
+   "kind": "name",
+   "name": "Bab Segma",
+   "nameEn": "Bab Sagma",
+   "updated": "2026-12-10T12:20:40.873Z"
   }
  ]
 }
