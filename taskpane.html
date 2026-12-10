@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Fès Maps</title>
   <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
-  <link rel="stylesheet" href="styles.css?v=bb477fc" />
+  <link rel="stylesheet" href="styles.css?v=8b3215c" />
   <meta http-equiv="Cache-Control" content="no-cache" />
-  <script>window.__FES_VERSION="bb477fc · 2026-12-10 00:09";window.__FES_SHARED_URL="https://fes-maps-relay.telemsanihidaya.workers.dev";</script>
+  <script>window.__FES_VERSION="8b3215c · 2026-12-10 11:48";window.__FES_SHARED_URL="https://fes-maps-relay.telemsanihidaya.workers.dev";</script>
 </head>
 <body>
   <div class="app">
@@ -125,6 +125,13 @@
 
         <!-- STYLE -->
         <section class="panel hidden" data-panel="style">
+          <h3>Text size <span id="szSaved" class="mini okc"></span></h3>
+          <div class="szbox">
+            <label class="field">All text <span id="szAllVal" class="szval">100%</span><input id="szAll" type="range" min="0.5" max="2.5" step="0.05" value="1" /></label>
+            <label class="field">Street names <span id="szStreetsVal" class="szval">100%</span><input id="szStreets" type="range" min="0.5" max="2.5" step="0.05" value="1" /></label>
+            <div id="szList" class="hlist"></div>
+            <button id="szResetAll" class="link">Reset all text sizes</button>
+          </div>
           <h3>Look</h3>
           <div id="presetGrid" class="presets"></div>
           <h3>Colours</h3>
@@ -132,7 +139,7 @@
           <details class="more">
             <summary>Text &amp; lines</summary>
             <label class="field">Font <select id="font"></select></label>
-            <label class="field">Label size <input id="labelScale" type="range" min="0.6" max="2" step="0.05" value="1" /></label>
+            <input id="labelScale" type="range" min="0.6" max="2" step="0.05" value="1" hidden />
             <label class="field">Line weight <input id="lineScale" type="range" min="0.5" max="2.5" step="0.05" value="1" /></label>
             <label class="tog small"><input type="checkbox" id="casing" /><span>Outline roads</span></label>
             <label class="tog small"><input type="checkbox" id="buildingOutline" /><span>Outline buildings</span></label>
@@ -219,7 +226,7 @@
       setTimeout(function () { if (!window.__fesReady && !legacy) show('The map script did not load. Reload the page (Ctrl+F5).'); }, 15000);
     })();
   </script>
-  <script src="fes-data.js?v=bb477fc"></script>
-  <script src="app.js?v=bb477fc"></script>
+  <script src="fes-data.js?v=8b3215c"></script>
+  <script src="app.js?v=8b3215c"></script>
 </body>
 </html>

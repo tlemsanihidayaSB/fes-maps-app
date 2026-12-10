@@ -6,7 +6,7 @@
  *
  *   GET  /            → { ok, records }
  *   POST / { action: 'upsert' | 'remove', records: [...] } → { ok, records }
- *   record: { id, kind: 'add', lon, lat, type, name, nameEn }  |  { id, kind: 'delete', name }
+ *   record: { id, kind: 'add', lon, lat, type, name, nameEn }  |  { id, kind: 'delete', name }  |  { id: 'sz:…', kind: 'size', value }
  */
 const REPO = 'tlemsanihidayaSB/fes-maps-app';
 const PATH = 'data/places.json';
@@ -47,6 +47,7 @@ function clean(r) {
   const id = text(r && r.id, 80);
   if (!/^[A-Za-z0-9][A-Za-z0-9:_\-]{0,79}$/.test(id)) return null;
   if (r.kind === 'delete') return { id, kind: 'delete', name: text(r.name, 200) };
+  if (r.kind === 'size') { const v = Number(r.value); return v >= 0.3 && v <= 4 ? { id, kind: 'size', value: Math.round(v * 100) / 100 } : null; }
   const lon = Number(r.lon), lat = Number(r.lat);
   if (!(lon > AREA.w && lon < AREA.e && lat > AREA.s && lat < AREA.n)) return null;
   const name = text(r.name, 200);

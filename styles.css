@@ -191,3 +191,12 @@ details.more summary { cursor: pointer; color: var(--muted); font-size: 12px; fo
 .mini.okc { color: #1a7f37; } .mini.badc { color: #b42318; }
 .btn.ghost.danger { color: #b42318; }
 .btn.ghost.danger:hover { border-color: #b42318; }
+.pop .sizes { border-top: 1px solid var(--line, #e5e5e5); margin-top: 8px; padding-top: 6px; }
+.pop .szrow { display: flex; align-items: center; gap: 6px; margin: 3px 0; font-size: 12px; }
+.pop .szrow span { flex: 1; }
+.pop .szrow b { min-width: 40px; text-align: center; font-variant-numeric: tabular-nums; }
+.szbox .field { display: block; }
+.szval { float: right; font-variant-numeric: tabular-nums; color: #555; }
+.szbox #szList { margin: 4px 0; }
+.szbox .hrow { display: flex; align-items: center; gap: 6px; padding: 4px 0; border-top: 1px solid #f0eeea; font-size: 12px; }
+.szbox .hrow .t { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
