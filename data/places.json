@@ -17,6 +17,12 @@
    "kind": "delete",
    "name": "Tanneries view",
    "updated": "2026-12-10T11:48:11.855Z"
+  },
+  {
+   "id": "r8161892",
+   "kind": "delete",
+   "name": "sheep skin tannery",
+   "updated": "2026-12-10T11:48:17.085Z"
   }
  ]
 }
