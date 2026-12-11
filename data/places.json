@@ -99,16 +99,6 @@
    "updated": "2026-12-10T12:10:55.065Z"
   },
   {
-   "id": "mmxhisug6n2gk",
-   "kind": "add",
-   "lon": -4.9733169,
-   "lat": 34.0652983,
-   "type": "craft_shop",
-   "name": "Place Seffarine",
-   "nameEn": "",
-   "updated": "2026-12-10T12:15:31.730Z"
-  },
-  {
    "id": "n262468067",
    "kind": "delete",
    "name": "Bab Jdid",
