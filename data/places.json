@@ -184,6 +184,16 @@
    "name": "Bab Sid El Aouad",
    "nameEn": "",
    "updated": "2026-12-10T12:28:29.906Z"
+  },
+  {
+   "id": "mmxiyvlcqp5cf",
+   "kind": "add",
+   "lon": -4.9725534,
+   "lat": 34.0640051,
+   "type": "gate",
+   "name": "Plac",
+   "nameEn": "",
+   "updated": "2026-12-11T12:33:19.828Z"
   }
  ]
 }
